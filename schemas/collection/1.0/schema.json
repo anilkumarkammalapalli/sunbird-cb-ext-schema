@@ -1386,6 +1386,12 @@
           },
           "creatorName": {
             "type": "string"
+          },
+          "sourceProgramId": {
+            "type": "string"
+          },
+          "sourceSessionId": {
+            "type": "string"
           }
         }
       }
